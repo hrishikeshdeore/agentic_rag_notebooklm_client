@@ -16,7 +16,7 @@ export function Sidebar() {
   };
 
   const handleNewProject = () => {
-    router.push("/projects");
+    router.push("/projects?new=true");
   };
 
   return (
