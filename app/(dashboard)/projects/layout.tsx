@@ -18,7 +18,9 @@ export default function DashboardLayout({
 }) {
   return (
     <div className="flex h-screen bg-grey-50">
-      <Sidebar />
+      <Suspense fallback={<div className="w-64 bg-[#1a1a1a]" />}>
+        <Sidebar />
+      </Suspense>
       <main className="flex-1 flex flex-col">
         <Suspense fallback={<div className="p-6">Loading...</div>}>
           <AuthGuard>{children}</AuthGuard>
